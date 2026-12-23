@@ -83,7 +83,7 @@ if (!empty($cart)) {
                             <tr>
                                 <td><img src="<?= $item['image'] ?>" alt="<?= $item['name'] ?>" style="width: 100px;"></td>
                                 <td class="item-column"><?= htmlspecialchars($item['name']) ?></td>
-                                <td><input type="number" name="quantities[<?= $id ?>]" value="<?= $item['quantity'] ?>" min="1" data-item-id="<?= $id ?>" class="quantity-width"></td>
+                                <td><input type="number" name="quantities[<?= $id ?>]" value="<?= $item['quantity'] ?>" min="0" data-item-id="<?= $id ?>" class="quantity-width"></td>
                                 <td>₱<?= number_format($item['price'] / 100, 2) ?></td>
                                 <td id="subtotal-<?= $id ?>">₱<?= number_format(($item['price'] * $item['quantity']) / 100, 2) ?></td>
                                 <td>
