@@ -83,4 +83,10 @@ This is a student project and is not affiliated with Funko.
 * Elmalia Jane S. Diaz ([@EJD222](https://github.com/EJD222))
 * Joshua Benneth P. Daguio ([@JoshDaguio](https://github.com/JoshDaguio))
 
+## License and Disclaimer
+
+Copyright © Elmalia Jane S. Diaz and Joshua Benneth P. Daguio. The source code is released under the [MIT License](LICENSE). The license covers the original code only, not third-party characters, names, artwork or other assets.
+
+This is an unofficial student project. Funko and Pop! belong to Funko, and the characters, people, product names and images shown belong to their respective owners. It is not affiliated with or endorsed by them, and it does not sell real products. Third-party libraries keep their own licenses.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
