@@ -6,7 +6,7 @@ if (!isset($_SESSION['cart'])) {
 }
 
 $itemId = $_POST['add_to_cart'];
-$quantity = isset($_POST["quantity_$itemId"]) ? (int)$_POST["quantity_$itemId"] : 1;
+$quantity = isset($_POST["quantity_$itemId"]) ? max(1, (int)$_POST["quantity_$itemId"]) : 1;
 
 $items = include 'items.php';
 

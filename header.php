@@ -28,36 +28,11 @@
                                 <span>Basket</span>
                                 <span class="header__basket--items" id="BasketItems">0</span>
                                 <script>
-        // Function to retrieve basket count from localStorage and display it
-        function displayBasketCount() {
-            var basketItemsElement = document.getElementById("BasketItems");
-            var basketItemCount = localStorage.getItem('basketItemCount');
-
-            // Display the basket count if it exists in localStorage
-            if (basketItemCount !== null) {
-                basketItemsElement.innerText = basketItemCount;
-            } else {
-                basketItemsElement.innerText = 0; // Default to 0 if no count exists
-            }
-        }
-
-        // Call the function to display basket count when the page loads
-        window.onload = function() {
-            displayBasketCount();
-            
-            // Check if the cart is cleared and clear basket count accordingly
-            if (sessionStorage.getItem('cartCleared')) {
-                clearBasketCount();
-                sessionStorage.removeItem('cartCleared'); // Remove the flag after clearing the count
-            }
-        };
-
-        // Function to clear basket count when cart is cleared
-        function clearBasketCount() {
-            localStorage.removeItem('basketItemCount'); // Remove the count from localStorage
-            document.getElementById("BasketItems").innerText = 0; // Reset the display to 0
-        }
-    </script>
+                                    // Show the real basket count, taken from the PHP session
+                                    fetch('cart-count.php', { cache: 'no-store' })
+                                        .then(function(response) { return response.json(); })
+                                        .then(function(data) { document.getElementById('BasketItems').innerText = data.count; });
+                                </script>
                             </a>
                         </div>
                     </div>

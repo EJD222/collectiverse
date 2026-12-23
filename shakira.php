@@ -112,7 +112,7 @@
 
                                 <div class="product__qty">
                                     <label for="quantity" class="required">Qty</label>
-                                    <input type="text" name="quantity_7" value="1" min="1"></label>
+                                    <input type="number" name="quantity_7" value="1" min="1"></label>
                                 </div>
 
                                 <div class="product__description funko-pop-text">
@@ -140,24 +140,7 @@
                                             <span class="add-to-basket-product-text">Add to Basket</span>
                                         </button>
 
-                                        <script>
-                                            // Function to update basket number and store in localStorage
-                                            function updateBasketNumber() {
-                                                var basketItemsElement = document.getElementById("BasketItems");
-                                                var currentBasketItemCount = parseInt(basketItemsElement.innerText);
-                                                var newBasketItemCount = currentBasketItemCount + 1;
-                                                basketItemsElement.innerText = newBasketItemCount;
 
-                                                localStorage.setItem('basketItemCount', newBasketItemCount);
-                                            }
-
-                                            // Function to be called when "Add to Basket" button is clicked
-                                            function addToBasketClicked() {
-                                                updateBasketNumber();
-                                            }
-
-                                            document.getElementById("add-to-basket").addEventListener("click", addToBasketClicked);
-                                        </script>
                                     </div>
                                 </div>
                             </form>

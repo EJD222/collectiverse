@@ -456,28 +456,7 @@
     <!-- Footer -->
     <?php include 'footer.php';?>
 
-    <script>
-        // Function to update basket number and store in localStorage
-        function updateBasketNumber() {
-            var basketItemsElement = document.getElementById("BasketItems");
-            var currentBasketItemCount = parseInt(basketItemsElement.innerText);
-            var newBasketItemCount = currentBasketItemCount + 1;
-            basketItemsElement.innerText = newBasketItemCount;
 
-            // Store the updated basket count in localStorage
-            localStorage.setItem('basketItemCount', newBasketItemCount);
-        }
-
-        // Function to be called when "Add to Basket" button is clicked
-        function addToBasketClicked() {
-            // Add your logic here to handle adding the product to the basket
-            // For now, let's just update the basket number
-            updateBasketNumber();
-        }
-
-        // Add click event listener to "Add to Basket" button
-        document.getElementById("add-to-basket").addEventListener("click", addToBasketClicked);
-    </script>
 
     <!-- Swiper JS -->
     <script data-cfasync="false" src="https://minifigures.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
