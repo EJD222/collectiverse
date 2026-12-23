@@ -23,7 +23,7 @@ An e-commerce website for Funko Pop collectibles, built with PHP and Bootstrap, 
 
 COLLECTIVERSE is an online shop for Funko Pop collectibles. Visitors can browse regular, limited and special edition figures, add them to a basket and pay through Stripe Checkout. The project also uses n8n; its workflow is not included in this repository.
 
-This is a student project and is not affiliated with Funko.
+It was our project for the SIA01 course (BSIT, Year 3) at Angeles University Foundation. This is a student project and is not affiliated with Funko.
 
 ### Built With
 
