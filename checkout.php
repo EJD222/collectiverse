@@ -7,7 +7,9 @@ if (!isset($_SESSION['cart']) || empty($_SESSION['cart'])) {
     exit();
 }
 
-$stripe_secret_key = ""; // change this with your own secret key
+// Read the key from the environment, or from the local .env file (not committed)
+$env = is_file(__DIR__ . '/.env') ? parse_ini_file(__DIR__ . '/.env') : [];
+$stripe_secret_key = getenv('STRIPE_SECRET_KEY') ?: ($env['STRIPE_SECRET_KEY'] ?? '');
 
 \Stripe\Stripe::setApiKey($stripe_secret_key);
 

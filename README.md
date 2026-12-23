@@ -54,7 +54,7 @@ This is a student project and is not affiliated with Funko.
    git clone https://github.com/EJD222/collectiverse.git
    cd collectiverse
    ```
-2. In `checkout.php`, set `$stripe_secret_key` to your own **test** key. Do not commit it.
+2. Copy `.env.example` to `.env` and put your own Stripe **test** secret key in it.
 3. Start PHP's built-in server
    ```sh
    php -S localhost:8000
